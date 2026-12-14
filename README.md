@@ -2,7 +2,6 @@
 
 Electrical and Electronics Engineering student at Bilkent University interested in software engineering and artificial intelligence. Currently developing programming and engineering skills through academic projects and coursework.
 
-I am actively seeking internship opportunities in software engineering, AI, and related fields.
 
 ## CV
 
